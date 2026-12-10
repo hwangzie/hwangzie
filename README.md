@@ -45,8 +45,8 @@ Informatics Engineering graduate from **Universitas Tanjungpura**. I turn techni
 ## 📈 Stats
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats-eight-theta.vercel.app/api?username=hwangzie&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"/>
-  <img height="160" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=hwangzie&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img height="160" src="./profile-summary-card-output/tokyonight/0-profile-details.svg"/>
+  <img height="160" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%"/>
